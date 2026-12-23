@@ -3,7 +3,7 @@ layout: post
 title: "Cities BoxのWeb版を作った"
 tags: [Cities Box, C/C++, OpenSiv3D]
 feature-img: "/assets/img/feature-img/261223.webp"
-thumbnail: "/assets/img/thumbnails/feature-img/261223.webp"
+thumbnail: "/assets/img/thumbnails/feature-img/261223.jpg"
 excerpt_separator: <!--more-->
 ---
 
